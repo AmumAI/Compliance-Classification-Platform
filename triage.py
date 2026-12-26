@@ -7,7 +7,7 @@ with open("FakeDevices25.csv", mode="r", newline="", encoding="utf-8-sig") as fi
         elif row["OS EOL"] == "Yes":
             row["Compliance"] = "Non-Compliant"
             row["Reason Non-Compliant"] = "OS-EOL"
-        elif int(row["Last CheckIn Days"]) > '30':
+        elif row["Last CheckIn Days"].strip().isdigit() and int(row["Last CheckIn Days"].strip()) > 30:
             row["Compliance"] = "Non-Compliant"
             row["Reason Non-Compliant"] = "Last CheckIn > 30Days"
         else:
