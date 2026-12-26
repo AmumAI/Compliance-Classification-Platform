@@ -1,0 +1,26 @@
+Device Name,Serial Number,OS version,Last Check-In,Manufacturer,Model,OS,Feature version,Patch Month,Update Type,Release Date,Patch Level,Compliance,OS EOL,Last CheckIn Days,ServiceNow Status,Reboot Pending,Last Reboot,Reason Non-Compliant,Days Since Reboot,Compliance Scope
+LAB-001,FAKE0001,10.0.26200.9500,2026-12-26 08:53,HP,EliteBook 840 G9,Win11,Win11 25H2,2026-12,Security,2026-12-08,Current,,No,0,In use,No,2026-12-23 08:53,,3,In Scope
+LAB-002,FAKE0002,10.0.26200.9500,2026-12-25 08:46,Lenovo,ThinkPad T14 Gen 3,Win11,Win11 25H2,2026-12,Security,2026-12-08,Current,,No,1,In use,No,2026-12-21 08:46,,5,In Scope
+LAB-003,FAKE0003,10.0.26100.9500,2026-12-24 08:39,Dell Inc.,Latitude 7440,Win11,Win11 24H2,2026-12,Security,2026-12-08,Current,,No,2,In use,No,2026-12-24 08:39,,2,In Scope
+LAB-004,FAKE0004,10.0.26200.9300,2026-12-25 08:32,Microsoft,Surface Laptop 5,Win11,Win11 25H2,2026-11,Security,2026-11-10,N-1,,No,1,In use,No,2026-12-06 08:32,,20,In Scope
+LAB-005,FAKE0005,10.0.26200.9500,2026-12-26 08:25,Dell Inc.,Latitude 5430,Win11,Win11 25H2,2026-12,Security,2026-12-08,Current,,No,0,In use,Yes,2026-12-14 08:25,,12,In Scope
+LAB-006,FAKE0006,10.0.26100.8900,2026-12-22 08:18,HP,EliteBook 840 G9,Win11,Win11 24H2,2026-09,Security,2026-09-08,N-3,,No,4,In use,Yes,2026-10-12 08:18,,75,In Scope
+LAB-007,FAKE0007,10.0.26200.9300,2026-11-11 08:11,Lenovo,ThinkPad T14 Gen 3,Win11,Win11 25H2,2026-11,Security,2026-11-10,N-1,,No,45,In use,No,2026-11-11 08:11,,45,In Scope
+LAB-008,FAKE0008,10.0.26200.9100,2026-12-23 08:04,Dell Inc.,Latitude 7440,Win11,Win11 25H2,2026-10,Security,2026-10-13,N-2,,No,3,In use,No,2026-11-26 08:04,,30,In Scope
+LAB-009,FAKE0009,10.0.26100.9500,2026-12-25 07:57,Microsoft,Surface Laptop 5,Win11,Win11 24H2,2026-12,Security,2026-12-08,Current,,No,1,In use,No,2026-12-20 07:57,,6,In Scope
+LAB-010,FAKE0010,10.0.26200.9300,2026-12-26 07:50,Dell Inc.,Latitude 5430,Win11,Win11 25H2,2026-11,Security,2026-11-10,N-1,,No,0,In use,Yes,2026-11-23 07:50,,33,In Scope
+LAB-011,FAKE0011,10.0.19045.9300,2026-12-24 07:43,HP,EliteBook 840 G9,Win10,Win10 22H2,2026-11,Security,2026-11-10,N-1,,Yes,2,In use,No,2026-11-16 07:43,,40,In Scope
+LAB-012,FAKE0012,10.0.26100.9500,2026-12-23 07:36,Lenovo,ThinkPad T14 Gen 3,Win11,Win11 24H2,2026-12,Security,2026-12-08,Current,,No,3,In use,No,2026-12-17 07:36,,9,In Scope
+LAB-013,FAKE0013,10.0.26200.8900,2026-10-25 07:29,Dell Inc.,Latitude 7440,Win11,Win11 25H2,2026-09,Security,2026-09-08,N-3,,No,62,In use,No,2026-10-22 07:29,,65,In Scope
+LAB-014,FAKE0014,10.0.26200.9500,2026-12-26 07:22,Microsoft,Surface Laptop 5,Win11,Win11 25H2,2026-12,Security,2026-12-08,Current,,No,0,In use,No,2026-12-25 07:22,,1,In Scope
+LAB-015,FAKE0015,10.0.26100.9500,,Dell Inc.,Latitude 5430,Win11,Win11 24H2,2026-12,Security,2026-12-08,Current,,No,,In use,No,,,,In Scope
+LAB-016,FAKE0016,10.0.26200.9300,2026-12-10 07:08,HP,EliteBook 840 G9,Win11,Win11 25H2,2026-11,Security,2026-11-10,N-1,,No,16,In use,No,2026-12-08 07:08,,18,In Scope
+LAB-017,FAKE0017,10.0.26200.8900,2026-12-21 07:01,Lenovo,ThinkPad T14 Gen 3,Win11,Win11 25H2,2026-09,Security,2026-09-08,N-3,,No,5,In use,No,2026-09-22 07:01,,95,In Scope
+LAB-018,FAKE0018,10.0.19045.9100,2026-12-25 06:54,Dell Inc.,Latitude 7440,Win10,Win10 22H2,2026-10,Security,2026-10-13,N-2,,Yes,1,In use,Yes,2026-11-01 06:54,,55,In Scope
+LAB-019,FAKE0019,10.0.26200.9500,2026-12-24 06:47,Microsoft,Surface Laptop 5,Win11,Win11 25H2,2026-12,Security,2026-12-08,Current,,No,2,In use,No,2026-12-15 06:47,,11,In Scope
+LAB-020,FAKE0020,10.0.26200.9500,2026-12-25 06:40,Dell Inc.,Latitude 5430,Win11,Win11 25H2,2026-12,Security,2026-12-08,Current,,No,1,In use,No,2026-12-22 06:40,,4,In Scope
+LAB-021,FAKE0021,10.0.26100.8900,2026-09-17 06:33,HP,EliteBook 840 G9,Win11,Win11 24H2,2026-09,Security,2026-09-08,N-3,,No,100,Missing,No,2026-09-16 06:33,,101,Excluded - ServiceNow Not-In-Use
+LAB-022,FAKE0022,10.0.26200.8900,2026-09-27 06:26,Lenovo,ThinkPad T14 Gen 3,Win11,Win11 25H2,2026-09,Security,2026-09-08,N-3,,No,90,In stock,No,2026-09-25 06:26,,92,Excluded - ServiceNow Not-In-Use
+LAB-023,FAKE0023,10.0.26200.8900,,Dell Inc.,Latitude 7440,Win11,Win11 25H2,2026-09,Security,2026-09-08,N-3,,No,,In stock,No,,,,Excluded - ServiceNow Not-In-Use
+LAB-024,FAKE0024,10.0.26100.9300,2026-11-16 06:12,Microsoft,Surface Laptop 5,Win11,Win11 24H2,2026-11,Security,2026-11-10,N-1,,No,40,Retired,No,2026-11-15 06:12,,41,Excluded - ServiceNow Not-In-Use
+LAB-025,FAKE0025,10.0.19045.8900,2026-09-12 06:05,Dell Inc.,Latitude 5430,Win10,Win10 22H2,2026-09,Security,2026-09-08,N-3,,Yes,105,Missing,Yes,2026-09-09 06:05,,108,Excluded - ServiceNow Not-In-Use
