@@ -5,8 +5,8 @@ app = FastAPI()
 
 @app.get("/devices/{name}")
 def get_device(name: str):
-    with open("____", newline="", encoding="utf-8-sig") as file:
+    with open("TriageResults.csv", newline="", encoding="utf-8-sig") as file:
         for row in csv.DictReader(file):
-            if row["____"] == name:
+            if row["Device Name"] == name:
                 return row
     return {"error": "Device not found"}
